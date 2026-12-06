@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andrés Mejía · Cantautor de pop alternativo · El Soñador Latino</title>
+<meta name="description" content="Andrés Mejía, cantautor de pop alternativo con alma latina desde Montería, Colombia. Escucha Caminando, Simple Mortal y los EPs Lo Imposible Cuesta Más y No Pares, camino al álbum El Soñador Latino (2027).">
+<!-- Aquí irá la etiqueta de verificación de Google Search Console:
+<meta name="google-site-verification" content="CÓDIGO_DE_GOOGLE"> -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Andrés Mejía · El Soñador Latino">
+<meta property="og:description" content="Pop alternativo con alma latina desde Montería, Colombia. Lo imposible cuesta un poco más.">
+<meta property="og:image" content="https://andresmejiamusic-gif.github.io/assets/fotos/am-3775.jpg">
+<meta property="og:url" content="https://andresmejiamusic-gif.github.io/">
+<link rel="canonical" href="https://andresmejiamusic-gif.github.io/">
+<meta name="theme-color" content="#A4502A">
+<link rel="icon" href="assets/marca/sello-color.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Caveat:wght@700&family=Bebas+Neue&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MusicGroup",
+  "name": "Andrés Mejía",
+  "genre": ["Pop alternativo", "Pop latino"],
+  "foundingLocation": {"@type": "Place", "name": "Montería, Córdoba, Colombia"},
+  "image": "https://andresmejiamusic-gif.github.io/assets/fotos/am-3775.jpg",
+  "url": "https://andresmejiamusic-gif.github.io/",
+  "sameAs": [
+    "https://open.spotify.com/artist/4WZKN2tmB7vlnxE10CWF1C",
+    "https://www.instagram.com/andresmejiamusica/",
+    "https://www.youtube.com/@andresmejiamusic",
+    "https://www.tiktok.com/@andresmejiamusic1"
+  ],
+  "event": {
+    "@type": "MusicEvent",
+    "name": "Andrés Mejía en vivo · JAM",
+    "startDate": "2026-12-27T20:00:00-05:00",
+    "location": {"@type": "Place", "name": "Galería 29", "address": "Montería, Córdoba, Colombia"}
+  }
+}
+</script>
+<style>
+  /* ===== Línea visual "El Soñador Latino" · Sol de los 70s ===== */
+  :root{
+    --crema:#F2E6CC; --papel:#F7EEDB; --terracota:#A4502A; --mostaza:#E3B04B;
+    --oliva:#4B5A2A; --tinta:#2A211A; --noche:#1E1813;
+    --cafe:#4A1F17; --rojo:#C8452F; --naranja:#E0833A;
+    --display:'Shrikhand', Georgia, serif; --sans:'DM Sans', Arial, sans-serif;
+    --mano:'Caveat', cursive; --cartel:'Bebas Neue', Impact, sans-serif;
+    --ancho:1200px; --pad:clamp(20px, 5vw, 64px);
+  }
+  *{ box-sizing:border-box; margin:0; padding:0 }
+  html{ scroll-behavior:smooth; scroll-padding-top:72px }
+  body{ font-family:var(--sans); color:var(--tinta); background:var(--crema); font-size:18px; line-height:1.6; overflow-x:hidden }
+  body::after{ content:""; position:fixed; inset:0; pointer-events:none; z-index:100; opacity:.22; background:url("assets/marca/grano.png") repeat }
+  a{ color:inherit; text-decoration:none }
+  img{ display:block; max-width:100% }
+  .wrap{ max-width:var(--ancho); margin:0 auto; padding:0 var(--pad) }
+  section{ position:relative; overflow:hidden; padding:clamp(72px, 10vw, 120px) 0 }
+
+  /* Elementos de marca */
+  .eyebrow{ font-weight:700; font-size:13px; letter-spacing:.28em; text-transform:uppercase; color:var(--terracota) }
+  .h1{ font-family:var(--display); font-weight:400; font-size:clamp(44px, 6.4vw, 78px); line-height:1.02; color:var(--tinta);
+       text-shadow:3px 3px 0 var(--mostaza), 6px 6px 0 var(--naranja); margin-top:10px }
+  .h2{ font-family:var(--display); font-weight:400; font-size:clamp(36px, 4.8vw, 56px); line-height:1.05; color:var(--tinta);
+       text-shadow:3px 3px 0 var(--mostaza); margin-top:10px }
+  .dark, .on-terra{ color:var(--crema) }
+  .dark .eyebrow, .on-terra .eyebrow{ color:var(--mostaza) }
+  .dark .h1, .dark .h2, .on-terra .h1, .on-terra .h2{ color:var(--crema); text-shadow:3px 3px 0 var(--rojo), 6px 6px 0 var(--mostaza) }
+  .dark{ background:var(--noche) }
+  .on-terra{ background:var(--terracota) }
+
+  /* Línea western con estrella */
+  .linea{ display:block; position:relative; width:200px; height:16px; margin:22px 0; --c:var(--terracota) }
+  .linea::before{ content:""; position:absolute; left:0; right:0; top:4px; height:8px; border-top:2px solid var(--c); border-bottom:2px solid var(--c);
+    -webkit-mask:linear-gradient(90deg,#000 0 calc(50% - 15px),transparent calc(50% - 15px) calc(50% + 15px),#000 calc(50% + 15px));
+    mask:linear-gradient(90deg,#000 0 calc(50% - 15px),transparent calc(50% - 15px) calc(50% + 15px),#000 calc(50% + 15px)) }
+  .linea::after{ content:"\2726"; position:absolute; left:50%; top:50%; transform:translate(-50%,-52%); font-size:17px; line-height:1; color:var(--c) }
+  .dark .linea, .on-terra .linea{ --c:var(--mostaza) }
+  .centro{ text-align:center } .centro .linea{ margin-left:auto; margin-right:auto }
+
+  .sunburst{ position:absolute; border-radius:50%; pointer-events:none;
+    background:repeating-conic-gradient(from 0deg, var(--c1) 0 7.5deg, var(--c2) 7.5deg 15deg);
+    -webkit-mask:radial-gradient(circle, #000 30%, transparent 70%); mask:radial-gradient(circle, #000 30%, transparent 70%) }
+
+  .btn{ display:inline-flex; align-items:center; gap:10px; font-weight:700; font-size:14px; letter-spacing:.16em; text-transform:uppercase;
+        padding:15px 26px; border:2px solid var(--tinta); background:var(--tinta); color:var(--crema); transition:transform .2s, box-shadow .2s }
+  .btn:hover{ transform:translate(-3px,-3px); box-shadow:4px 4px 0 var(--mostaza), 7px 7px 0 var(--naranja) }
+  .btn.claro{ background:transparent; color:var(--tinta) }
+  .dark .btn.claro, .on-terra .btn.claro{ color:var(--crema); border-color:var(--crema) }
+
+  .frame{ background:var(--papel); padding:10px 10px 0; box-shadow:0 2px 0 rgba(42,33,26,.15), 0 14px 30px -12px rgba(42,33,26,.45); transition:transform .25s }
+  .frame img{ width:100%; aspect-ratio:1; object-fit:cover }
+  .frame figcaption{ font-weight:700; font-size:15px; padding:9px 2px 11px; line-height:1.15; color:var(--tinta) }
+  .frame figcaption small{ display:block; font-weight:500; font-size:10px; letter-spacing:.16em; text-transform:uppercase; color:var(--terracota); margin-top:4px }
+
+  /* Aparición suave al hacer scroll */
+  .rev{ opacity:0; transform:translateY(24px); transition:opacity .8s ease, transform .8s ease }
+  .rev.vis{ opacity:1; transform:none }
+  @media (prefers-reduced-motion: reduce){ .rev{ opacity:1; transform:none; transition:none } html{ scroll-behavior:auto } }
+
+  /* ===== NAVEGACIÓN ===== */
+  .nav{ position:fixed; top:0; left:0; right:0; z-index:90; background:rgba(242,230,204,.96); transition:box-shadow .3s }
+  .nav.solida{ background:rgba(242,230,204,.96); box-shadow:0 1px 0 rgba(42,33,26,.12); backdrop-filter:blur(6px) }
+  .nav .wrap{ display:flex; align-items:center; justify-content:space-between; height:68px; max-width:1360px }
+  .nav .marca{ display:flex; align-items:center; gap:10px; font-family:var(--display); font-size:22px }
+  .nav .marca img{ width:40px; height:40px }
+  .nav ul{ display:flex; gap:26px; list-style:none }
+  .nav ul a{ font-weight:700; font-size:12.5px; letter-spacing:.2em; text-transform:uppercase; padding:6px 0; border-bottom:2px solid transparent }
+  .nav ul a:hover{ border-color:var(--terracota) }
+  .nav .menu{ display:none; background:none; border:0; font-size:28px; cursor:pointer; color:var(--tinta) }
+  @media (max-width:900px){
+    .nav .menu{ display:block }
+    .nav ul{ position:fixed; top:68px; left:0; right:0; flex-direction:column; gap:0; background:var(--crema); padding:8px var(--pad) 20px; box-shadow:0 12px 20px -12px rgba(0,0,0,.3); display:none }
+    .nav ul.abierto{ display:flex }
+    .nav ul a{ display:block; padding:14px 0; border-bottom:1px solid rgba(42,33,26,.1) }
+  }
+
+  /* ===== 1 · PORTADA ===== */
+  .hero{ position:relative; overflow:hidden; min-height:min(100vh, 920px); padding:0; display:grid; grid-template-columns:1.05fr 1fr; background:var(--crema) }
+  .hero .sunburst{ --c1:rgba(227,176,75,.5); --c2:rgba(242,230,204,0); width:1300px; height:1300px; left:-380px; top:-260px }
+  .hero .sol{ position:absolute; left:12%; width:min(430px, 60vw); aspect-ratio:2/1; bottom:12%; border-radius:999px 999px 0 0; background:var(--mostaza); opacity:.85 }
+  .hero .lado{ position:relative; z-index:2; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:110px var(--pad) 70px }
+  .hero .logo{ width:min(600px, 92%) }
+  .hero .tag{ font-family:var(--mano); font-size:clamp(30px, 3.2vw, 42px); color:var(--cafe); margin-top:30px; line-height:1.1 }
+  .hero .eyebrow{ margin-top:12px }
+  .hero .ctas{ display:flex; gap:14px; flex-wrap:wrap; justify-content:center; margin-top:34px }
+  .hero .foto{ position:relative; border-left:10px solid var(--terracota) }
+  .hero .foto img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 30% }
+  .hero .pie{ position:absolute; left:var(--pad); bottom:26px; z-index:3; font-size:12px; letter-spacing:.24em; text-transform:uppercase }
+  @media (max-width:900px){
+    .hero{ grid-template-columns:minmax(0,1fr); min-height:auto }
+    .hero .foto{ z-index:3 }
+    .hero .foto{ order:-1; height:78vh; border-left:0; border-bottom:10px solid var(--terracota) }
+    .hero .lado{ padding:50px var(--pad) 70px }
+  }
+
+  /* ===== PRÓXIMO SHOW ===== */
+  .show{ padding:0; background:var(--cafe); color:var(--crema) }
+  .show .wrap{ display:flex; align-items:center; justify-content:space-between; gap:28px; padding-top:26px; padding-bottom:26px; flex-wrap:wrap }
+  .show .chip{ display:inline-block; background:var(--mostaza); color:var(--tinta); font-family:var(--cartel); font-size:22px; letter-spacing:.12em; padding:4px 14px 2px }
+  .show .fecha{ font-family:var(--display); font-size:clamp(30px, 4vw, 44px); line-height:1; text-shadow:3px 3px 0 var(--rojo) }
+  .show .lugar{ font-size:15px; letter-spacing:.2em; text-transform:uppercase }
+  .show .lugar b{ display:block; font-family:var(--cartel); font-size:30px; letter-spacing:.05em; font-weight:400; color:var(--mostaza) }
+  .show .te{ font-family:var(--mano); font-size:34px; color:var(--mostaza) }
+
+  /* ===== 2 · BIOGRAFÍA ===== */
+  .bio .wrap{ display:grid; grid-template-columns:1.25fr 1fr; gap:clamp(36px, 6vw, 80px); align-items:center }
+  .bio p{ margin-bottom:16px; font-size:clamp(17px, 1.4vw, 19px) }
+  .bio .firma{ width:230px; margin-top:6px }
+  .bio .foto{ border:12px solid var(--papel); box-shadow:0 18px 40px -16px rgba(42,33,26,.55); transform:rotate(1.6deg) }
+  .bio .foto img{ width:100%; aspect-ratio:3/4; object-fit:cover }
+  .datos{ background:var(--cafe); color:var(--crema); padding:28px 0 }
+  .datos .wrap{ display:grid; grid-template-columns:repeat(4, 1fr); gap:20px }
+  .datos div div{ font-size:11px; letter-spacing:.2em; text-transform:uppercase }
+  .datos b{ display:block; font-family:var(--cartel); font-size:28px; letter-spacing:.04em; font-weight:400; color:var(--mostaza); line-height:1.1; margin-top:4px }
+  @media (max-width:900px){ .bio .wrap{ grid-template-columns:minmax(0,1fr) } .bio .foto{ max-width:440px; margin:0 auto } .datos .wrap{ grid-template-columns:1fr 1fr } }
+
+  /* ===== 3 · EL SOÑADOR LATINO ===== */
+  .album .sunburst{ --c1:rgba(227,176,75,.33); --c2:rgba(164,80,42,0); width:1600px; height:1600px; left:-200px; top:-700px }
+  .album .wrap{ position:relative; z-index:2; display:grid; grid-template-columns:1fr 1.5fr; gap:56px; align-items:start }
+  .album .lema{ font-family:var(--mano); font-size:clamp(40px, 4vw, 54px); line-height:1.05; color:var(--papel); margin-top:38px }
+  .album .lema::before{ content:"✦"; display:block; font-family:var(--sans); font-size:30px; color:var(--mostaza); margin-bottom:6px }
+  .caps{ display:grid; grid-template-columns:repeat(3, 1fr); gap:28px }
+  .cap .num{ font-family:var(--cartel); font-size:26px; letter-spacing:.1em; color:var(--mostaza); margin-bottom:10px }
+  .cap:hover .frame{ transform:rotate(-1.5deg) translateY(-4px) }
+  .cap .escuchar{ font-size:12px; letter-spacing:.2em; text-transform:uppercase; margin-top:14px; font-weight:700 }
+  .cap .escuchar::before{ content:"▶  " }
+  .cap.next .vacio{ aspect-ratio:1; border:2px dashed rgba(242,230,204,.6); display:flex; align-items:center; justify-content:center; padding:24px }
+  .cap.next .vacio img{ width:75% }
+  .cap.next .escuchar::before{ content:"" }
+  @media (max-width:900px){ .album .wrap{ grid-template-columns:minmax(0,1fr) } }
+  @media (max-width:600px){ .caps{ grid-template-columns:1fr 1fr } }
+
+  /* ===== 4 · SENCILLOS ===== */
+  .sencillos .cab{ display:flex; justify-content:space-between; align-items:flex-end; gap:20px; flex-wrap:wrap; margin-bottom:46px }
+  .sencillos .nota{ font-size:13px; letter-spacing:.16em; text-transform:uppercase; color:var(--cafe); font-weight:700 }
+  .grid-s{ display:grid; grid-template-columns:repeat(auto-fill, minmax(170px, 1fr)); gap:30px 24px }
+  .grid-s > *:nth-child(odd) .frame{ transform:rotate(-1deg) }
+  .grid-s > *:nth-child(even) .frame{ transform:rotate(.8deg) }
+  .grid-s a:hover .frame{ transform:rotate(0) translateY(-6px) }
+  .grid-s figure{ position:relative }
+  .play{ position:absolute; right:16px; top:16px; width:34px; height:34px; border-radius:50%; background:var(--terracota); color:var(--crema); font-size:13px; display:flex; align-items:center; justify-content:center; padding-left:2px }
+  .mas{ display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; gap:10px; padding:18px; background:var(--cafe); color:var(--crema); height:100%; min-height:220px }
+  .mas img{ width:96px }
+  .mas b{ font-family:var(--mano); font-size:26px; line-height:1.05 }
+  .mas span{ font-size:10px; letter-spacing:.2em; text-transform:uppercase; color:var(--mostaza) }
+
+  /* ===== 5 · VIDEOS ===== */
+  .videos .wrap{ display:grid; grid-template-columns:1fr 2fr; gap:56px }
+  .videos .cab p{ opacity:.9 }
+  .grid-v{ display:grid; grid-template-columns:1fr 1fr; gap:34px 28px }
+  .v .th{ position:relative; aspect-ratio:16/9; overflow:hidden; border:2px solid rgba(242,230,204,.25); background:#000; cursor:pointer }
+  .v .th img{ width:100%; height:100%; object-fit:cover; transition:transform .4s, opacity .3s }
+  .v .th:hover img{ transform:scale(1.04); opacity:.85 }
+  .v .th::after{ content:"▶"; position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:62px; height:62px; border-radius:50%; background:rgba(164,80,42,.92); color:var(--crema); font-size:22px; display:flex; align-items:center; justify-content:center; padding-left:4px; pointer-events:none }
+  .v .th.on::after{ display:none }
+  .v iframe{ position:absolute; inset:0; width:100%; height:100%; border:0 }
+  .v .tit{ font-family:var(--cartel); font-size:30px; letter-spacing:.04em; margin-top:10px; line-height:1.1 }
+  .v .tipo{ font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:var(--mostaza) }
+  @media (max-width:900px){ .videos .wrap{ grid-template-columns:minmax(0,1fr) } }
+  @media (max-width:600px){ .grid-v{ grid-template-columns:minmax(0,1fr) } }
+
+  /* ===== 6 · EN VIVO ===== */
+  .envivo .wrap{ display:grid; grid-template-columns:1.5fr 1fr; gap:60px; align-items:center }
+  .envivo ol{ list-style:none; border-left:2px solid rgba(164,80,42,.45); margin-left:8px }
+  .envivo li{ position:relative; padding:0 0 24px 32px; display:grid; grid-template-columns:84px 1fr; gap:10px }
+  .envivo li::before{ content:"✦"; position:absolute; left:-10px; top:3px; font-size:18px; color:var(--terracota); background:var(--crema); line-height:1 }
+  .envivo .y{ font-family:var(--cartel); font-size:34px; color:var(--terracota); line-height:1 }
+  .envivo .e{ font-size:16.5px; line-height:1.55 }
+  .envivo .lleno{ display:inline-block; border:2px solid var(--terracota); padding:12px 20px; margin-top:6px; font-size:16px }
+  .envivo .lleno b{ font-family:var(--mano); font-size:28px; color:var(--terracota) }
+  .envivo .foto{ border:12px solid var(--papel); box-shadow:0 18px 40px -16px rgba(42,33,26,.55); transform:rotate(-1.6deg) }
+  .envivo .foto img{ width:100%; aspect-ratio:3/4; object-fit:cover }
+  .envivo .foto figcaption{ font-family:var(--mano); font-size:26px; background:var(--papel); padding-top:8px; text-align:center; color:var(--cafe) }
+  @media (max-width:900px){ .envivo .wrap{ grid-template-columns:minmax(0,1fr) } .envivo .foto{ max-width:420px; margin:0 auto } .envivo li{ grid-template-columns:1fr; gap:4px } }
+
+  /* ===== 7 · GALERÍA ===== */
+  .galeria{ background:var(--papel) }
+  .galeria .cab{ margin-bottom:46px }
+  .grid-g{ columns:4 240px; column-gap:18px }
+  .grid-g button{ display:block; width:100%; margin-bottom:18px; break-inside:avoid; border:0; padding:8px 8px 0; background:#fff; cursor:zoom-in; box-shadow:0 12px 24px -14px rgba(42,33,26,.5); transition:transform .25s }
+  .grid-g button:nth-child(3n){ transform:rotate(-1deg) } .grid-g button:nth-child(3n+1){ transform:rotate(.7deg) }
+  .grid-g button:hover{ transform:scale(1.02) rotate(0) }
+  .grid-g img{ width:100%; height:auto; margin-bottom:8px }
+  .caja{ position:fixed; inset:0; z-index:200; background:rgba(30,24,19,.94); display:none; align-items:center; justify-content:center; padding:4vh 4vw }
+  .caja.on{ display:flex }
+  .caja img{ max-height:92vh; max-width:100%; border:10px solid var(--papel) }
+  .caja button{ position:absolute; background:none; border:0; color:var(--crema); font-size:44px; cursor:pointer; padding:10px 18px; line-height:1 }
+  .caja .x{ top:14px; right:14px } .caja .ant{ left:6px; top:50% } .caja .sig{ right:6px; top:50% }
+
+  /* ===== 8 · PRENSA ===== */
+  .grid-p{ display:grid; grid-template-columns:repeat(3,1fr); gap:30px; margin-top:46px }
+  .card{ background:var(--papel); padding:28px 28px 24px; display:flex; flex-direction:column; box-shadow:0 14px 30px -14px rgba(42,33,26,.45); border-top:8px solid var(--terracota); transition:transform .25s }
+  .card:hover{ transform:translateY(-6px) }
+  .card:nth-child(2){ border-top-color:var(--mostaza) } .card:nth-child(3){ border-top-color:var(--cafe) }
+  .card .medio{ font-family:var(--cartel); font-size:24px; letter-spacing:.08em; color:var(--terracota) }
+  .card .titular{ font-weight:700; font-size:22px; line-height:1.3; margin:12px 0 22px; flex:1 }
+  .card .row{ display:flex; justify-content:space-between; align-items:flex-end }
+  .card img{ width:96px; height:96px; object-fit:cover; border:6px solid #fff; box-shadow:0 6px 12px -6px rgba(0,0,0,.4) }
+  .card .leer{ font-size:12px; letter-spacing:.2em; text-transform:uppercase; font-weight:700; color:var(--terracota) }
+  @media (max-width:900px){ .grid-p{ grid-template-columns:minmax(0,1fr) } }
+
+  /* ===== 9 · CONTACTO ===== */
+  .contacto{ padding:0; display:grid; grid-template-columns:1.2fr 1fr }
+  .contacto .cont{ padding:clamp(72px, 9vw, 110px) var(--pad) }
+  .contacto .cont > p{ max-width:540px }
+  .dato{ margin-top:20px }
+  .dato .k{ font-size:12px; letter-spacing:.22em; text-transform:uppercase; color:var(--terracota); font-weight:700 }
+  .dato .v{ font-weight:700; font-size:clamp(20px, 2.3vw, 28px); margin-top:2px; word-break:break-word }
+  .dato .v a:hover{ color:var(--terracota) }
+  .redes{ display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:12px; margin-top:38px; max-width:560px }
+  .redes a{ background:var(--papel); border-top:4px solid var(--terracota); padding:10px 14px 9px; box-shadow:0 8px 16px -10px rgba(42,33,26,.5); transition:transform .2s }
+  .redes a:hover{ transform:translateY(-3px) }
+  .redes a:nth-child(2){ border-top-color:var(--mostaza) } .redes a:nth-child(3){ border-top-color:var(--rojo) } .redes a:nth-child(4){ border-top-color:var(--oliva) }
+  .redes .r{ font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:var(--terracota); font-weight:700 }
+  .redes .u{ font-weight:700; font-size:15px }
+  .redes .c{ font-family:var(--cartel); font-size:20px; color:var(--cafe); letter-spacing:.03em }
+  .contacto .foto{ position:relative; border-left:10px solid var(--terracota); min-height:520px }
+  .contacto .foto img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 25% }
+  @media (max-width:900px){ .contacto{ grid-template-columns:minmax(0,1fr) } .contacto .foto{ border-left:0; border-top:10px solid var(--terracota); min-height:70vh } }
+
+  /* ===== PIE ===== */
+  footer{ background:var(--noche); color:var(--crema); padding:56px 0 40px; text-align:center }
+  footer .sello{ width:110px; margin:0 auto }
+  footer .lema{ font-family:var(--mano); font-size:34px; color:var(--mostaza); margin-top:16px }
+  footer small{ display:block; margin-top:18px; font-size:12px; letter-spacing:.2em; text-transform:uppercase; opacity:.6 }
+</style>
+</head>
+<body>
+
+<!-- NAVEGACIÓN -->
+<nav class="nav" id="nav">
+  <div class="wrap">
+    <a class="marca" href="#inicio"><img src="assets/marca/sello-color.svg" alt="">Andrés Mejía</a>
+    <button class="menu" id="menu" aria-label="Abrir menú">☰</button>
+    <ul id="enlaces">
+      <li><a href="#bio">Sobre mí</a></li>
+      <li><a href="#album">El álbum</a></li>
+      <li><a href="#musica">Música</a></li>
+      <li><a href="#videos">Videos</a></li>
+      <li><a href="#envivo">En vivo</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- 1 · PORTADA -->
+<header class="hero" id="inicio">
+  <div class="sunburst"></div>
+  <div class="sol"></div>
+  <div class="lado">
+    <h1 style="margin:0"><img class="logo" src="assets/marca/logo70-color.svg" alt="Andrés Mejía"></h1>
+    <div class="tag">Pop alternativo con alma latina</div>
+    <div class="eyebrow">Camino a "El Soñador Latino" · 2027</div>
+    <div class="ctas">
+      <a class="btn" href="https://open.spotify.com/artist/4WZKN2tmB7vlnxE10CWF1C" target="_blank" rel="noopener">▶ Escúchame en Spotify</a>
+      <a class="btn claro" href="#show">Próximo show</a>
+    </div>
+  </div>
+  <div class="foto"><img src="assets/fotos/am-3775.jpg" alt="Andrés Mejía con sombrero y camisa floral"></div>
+  <div class="pie">Montería · Colombia</div>
+</header>
+
+<!-- PRÓXIMO SHOW -->
+<section class="show" id="show">
+  <div class="wrap">
+    <div><span class="chip">En vivo · JAM</span></div>
+    <div class="fecha">Dom 27 dic · 8:00 p. m.</div>
+    <div class="lugar"><b>Galería 29</b>Montería</div>
+    <div class="te">Te espero ✦</div>
+  </div>
+</section>
+
+<!-- 2 · BIOGRAFÍA -->
+<section class="bio" id="bio">
+  <div class="wrap">
+    <div class="rev">
+      <div class="eyebrow">Biografía</div>
+      <h2 class="h1">Hola, soy Andrés</h2>
+      <span class="linea"></span>
+      <p>Soy cantautor, monteriano y médico veterinario de profesión, pero la música es mi vocación. Mi casa es el pop alternativo, y desde ahí me mezclo con lo electrónico, lo caribeño, el rock, el funk y el disco, siempre con armonías vocales, sonido orgánico e instrumentos de nuestro folclor.</p>
+      <p>Escribo canciones sobre la resiliencia, el amor propio y las ganas de disfrutar la vida, para la gente que, como yo, quiere salir adelante. Desde 2022 he lanzado 11 sencillos y 2 EPs; entre ellos están <i>Caminando</i>, <i>Simple Mortal</i>, <i>Escuchamos pero no Juzgamos</i> y <i>No Pares</i>.</p>
+      <p>En 2026 lancé dos EPs, y cada uno es un capítulo de <i>El Soñador Latino</i>, mi álbum de 2027. Ahí me meto de lleno en nuestras sonoridades latinas y en ese espíritu de lucha que nos une como latinoamericanos.</p>
+      <img class="firma" src="assets/marca/firma-cafe.svg" alt="Firma de Andrés Mejía">
+    </div>
+    <figure class="foto rev"><img src="assets/fotos/am-3744.jpg" alt="Andrés Mejía sonriendo, con gorra AM"></figure>
+  </div>
+</section>
+<div class="datos">
+  <div class="wrap">
+    <div><div>De</div><b>Montería, Córdoba</b></div>
+    <div><div>Mi sonido</div><b>Pop alternativo</b></div>
+    <div><div>Hasta hoy</div><b>11 sencillos · 2 EPs</b></div>
+    <div><div>Lo que viene</div><b>El Soñador Latino · 2027</b></div>
+  </div>
+</div>
+
+<!-- 3 · EL SOÑADOR LATINO -->
+<section class="album on-terra" id="album">
+  <div class="sunburst"></div>
+  <div class="wrap">
+    <div class="rev">
+      <div class="eyebrow">Mi próximo álbum</div>
+      <h2 class="h1">El Soñador Latino</h2>
+      <span class="linea"></span>
+      <p>Lo estoy contando por capítulos. Cada EP es una puerta a ese soñador despierto que somos muchos: el latino que lucha, se cae, se levanta y sigue bailando.</p>
+      <div class="lema">Lo imposible cuesta un poco más.</div>
+    </div>
+    <div class="caps rev">
+      <a class="cap" href="https://open.spotify.com/album/1lYXyz7qxnBnkDqRX96iJr" target="_blank" rel="noopener">
+        <div class="num">Capítulo I</div>
+        <figure class="frame"><img src="assets/portadas/c-ep1.jpg" alt="Portada del EP Lo Imposible Cuesta Más"><figcaption>Lo Imposible Cuesta Más<small>EP · 2026</small></figcaption></figure>
+        <div class="escuchar">Escúchalo en Spotify</div>
+      </a>
+      <a class="cap" href="https://open.spotify.com/album/0CpHbVIkqoBvPGvbGxNfii" target="_blank" rel="noopener">
+        <div class="num">Capítulo II</div>
+        <figure class="frame"><img src="assets/portadas/c-ep2.jpg" alt="Portada del EP No Pares"><figcaption>No Pares<small>EP · 2026</small></figcaption></figure>
+        <div class="escuchar">Escúchalo en Spotify</div>
+      </a>
+      <div class="cap next">
+        <div class="num">El álbum</div>
+        <div class="vacio"><img src="assets/marca/sello-crema.svg" alt=""></div>
+        <div class="escuchar">Completo en 2027</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · SENCILLOS -->
+<section class="sencillos" id="musica">
+  <div class="wrap">
+    <div class="cab rev">
+      <div>
+        <div class="eyebrow">Mi música</div>
+        <h2 class="h2">Sencillos 2022 – 2026</h2>
+      </div>
+      <div class="nota">▶ Toca una portada y escúchala</div>
+    </div>
+    <div class="grid-s rev">
+      <a href="https://open.spotify.com/track/56semz5ESEsARcFlnDl9gL" target="_blank" rel="noopener"><figure class="frame"><img src="assets/portadas/c-simple-mortal.jpg" alt="" loading="lazy"><span class="play">▶</span><figcaption>Simple Mortal</figcaption></figure></a>
+      <a href="https://open.spotify.com/track/30obiQPApHlvDySeEz7Nyo" target="_blank" rel="noopener"><figure class="frame"><img src="assets/portadas/c-caminando.jpg" alt="" loading="lazy"><span class="play">▶</span><figcaption>Caminando</figcaption></figure></a>
+      <a href="https://open.spotify.com/track/7r0EUiTVPGK4QDkGWqXq0Z" target="_blank" rel="noopener"><figure class="frame"><img src="assets/portadas/c-no-vuelvas.jpg" alt="" loading="lazy"><span class="play">▶</span><figcaption>No Vuelvas</figcaption></figure></a>
+      <a href="https://open.spotify.com/track/1JQBLv3eeNaPEWTs13SP0d" target="_blank" rel="noopener"><figure class="frame"><img src="assets/portadas/c-corazon-de-metal.jpg" alt="" loading="lazy"><span class="play">▶</span><figcaption>Corazón de Metal</figcaption></figure></a>
+      <a href="https://open.spotify.com/track/4YT8WkJ8fgbqgOfX2CNQKy" target="_blank" rel="noopener"><figure class="frame"><img src="assets/portadas/c-bailemos.jpg" alt="" loading="lazy"><span class="play">▶</span><figcaption>Bailemos</figcaption></figure></a>
+      <a href="https://open.spotify.com/track/4eV9BsJbfcDZ5pQrLII6tq" target="_blank" rel="noopener"><figure class="frame"><img src="assets/portadas/c-amor-bonito.jpg" alt="" loading="lazy"><span class="play">▶</span><figcaption>Amor Bonito</figcaption></figure></a>
+      <div><figure class="frame"><img src="assets/portadas/c-monumento.jpg" alt="" loading="lazy"><figcaption>Monumento</figcaption></figure></div>
+      <div><figure class="frame"><img src="assets/portadas/c-me-tengo-a-mi.jpg" alt="" loading="lazy"><figcaption>Me Tengo a Mí</figcaption></figure></div>
+      <div><figure class="frame"><img src="assets/portadas/c-homo-deus.jpg" alt="" loading="lazy"><figcaption>Homo Deus<small>con Indian Sommer</small></figcaption></figure></div>
+      <div><figure class="frame"><img src="assets/portadas/c-ladron.jpg" alt="" loading="lazy"><figcaption>Ladrón de Cuello Blanco</figcaption></figure></div>
+      <div><figure class="frame"><img src="assets/portadas/c-pasarla-bien.jpg" alt="" loading="lazy"><figcaption>Pasarla Bien<small>con Mario Pinedo</small></figcaption></figure></div>
+      <a class="mas" href="https://open.spotify.com/artist/4WZKN2tmB7vlnxE10CWF1C" target="_blank" rel="noopener"><img src="assets/marca/sello-crema.svg" alt=""><b>Encuéntrame en todas las plataformas</b><span>Spotify · YouTube · Apple Music</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · VIDEOS -->
+<section class="videos dark" id="videos">
+  <div class="wrap">
+    <div class="cab rev">
+      <div class="eyebrow">Videos</div>
+      <h2 class="h1">Videos y en vivo</h2>
+      <span class="linea"></span>
+      <p>Del videoclip al acústico: así suena mi música cuando la toco con mi banda.</p>
+    </div>
+    <div class="grid-v rev">
+      <div class="v"><div class="th" data-yt="1fBj1Ch83Hs"><img src="assets/videos/yt-1fBj1Ch83Hs.jpg" alt="Videoclip de Caminando" loading="lazy"></div><div class="tit">Caminando</div><div class="tipo">Videoclip oficial</div></div>
+      <div class="v"><div class="th" data-yt="tOxMBQunsRY"><img src="assets/videos/yt-tOxMBQunsRY.jpg" alt="Sesiones Mestizo" loading="lazy"></div><div class="tit">Sesiones Mestizo</div><div class="tipo">Live session</div></div>
+      <div class="v"><div class="th" data-yt="ECHlYUNGpzk"><img src="assets/videos/yt-ECHlYUNGpzk.jpg" alt="Simple Mortal, versión extendida" loading="lazy"></div><div class="tit">Simple Mortal</div><div class="tipo">Versión extendida</div></div>
+      <div class="v"><div class="th" data-yt="9sIqqOl0YV8"><img src="assets/videos/yt-9sIqqOl0YV8.jpg" alt="Simple Mortal, fragmento acústico" loading="lazy"></div><div class="tit">Simple Mortal</div><div class="tipo">Fragmento acústico</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · EN VIVO -->
+<section class="envivo" id="envivo">
+  <div class="wrap">
+    <div class="rev">
+      <div class="eyebrow">En vivo</div>
+      <h2 class="h2">Donde he cantado</h2>
+      <span class="linea"></span>
+      <ol>
+        <li><span class="y">2026</span><span class="e"><b>Galería 29</b>, Montería — concierto en vivo con mi banda · <b>Plaza Cultural Magola Buendía (Casa Magola)</b>, Bogotá — invitado de Entonados Podcast en el homenaje a compositores colombianos · <b>Tulpa Rock Bar</b>, Bogotá — acústico · <b>Naturalia Café</b>, Medellín — acústico · <b>Sabotage Bar</b>, Montería — Unplugged · <b>Café La 14</b>, Sincelejo — Unplugged</span></li>
+        <li><span class="y">2025</span><span class="e"><b>Sala de Teatro Gestos</b> — <i>Historias de un Soñador</i> · <b>Festival Iberoamericano de Arte y Cultura por la Paz y el Medio Ambiente</b> · <b>Noche de Cantautores</b>, Un Río de Libros · <b>Galería 29</b> con banda completa</span></li>
+        <li><span class="y">2024</span><span class="e"><b>Casa Vieja 1920</b> — <i>¡Be Pop!</i> · <b>Wawa</b>, Montería — show de apertura</span></li>
+        <li><span class="y">2023</span><span class="e"><b>Festival Pintando 4 Historias</b>, Galería 29</span></li>
+        <li><span class="y">2022</span><span class="e"><b>Reinado Nacional de la Ganadería</b> — show central, Club Campestre Montería</span></li>
+      </ol>
+      <div class="lleno"><b>¡Lleno total!</b> &nbsp;Con mi banda llenamos Casa Vieja (2024) y Galería 29 (2023, 2025 y 2026)</div>
+    </div>
+    <figure class="foto rev"><img src="assets/fotos/am-3751.jpg" alt="Andrés Mejía con su guitarra" loading="lazy"><figcaption>Nos vemos en el próximo show</figcaption></figure>
+  </div>
+</section>
+
+<!-- 7 · GALERÍA -->
+<section class="galeria" id="galeria">
+  <div class="wrap">
+    <div class="cab centro rev">
+      <div class="eyebrow">Galería</div>
+      <h2 class="h2">Sesión de fotos 2026</h2>
+      <span class="linea"></span>
+    </div>
+    <div class="grid-g" id="galeria-fotos">
+      <button><img src="assets/fotos/am-3776.jpg" alt="Andrés Mejía con sombrero y gafas" loading="lazy"></button>
+      <button><img src="assets/fotos/am-3741.jpg" alt="Andrés Mejía con gorra AM" loading="lazy"></button>
+      <button><img src="assets/fotos/am-3771.jpg" alt="Andrés Mejía con gafas de sol" loading="lazy"></button>
+      <button><img src="assets/fotos/am-3758.jpg" alt="Andrés Mejía sonriendo" loading="lazy"></button>
+      <button><img src="assets/fotos/am-3761.jpg" alt="Andrés Mejía sentado" loading="lazy"></button>
+      <button><img src="assets/fotos/am-3778.jpg" alt="Andrés Mejía con sombrero, de perfil" loading="lazy"></button>
+      <button><img src="assets/fotos/am-3743.jpg" alt="Andrés Mejía mirando a un lado" loading="lazy"></button>
+      <button><img src="assets/fotos/am-3773.jpg" alt="Andrés Mejía de pie con camisa floral" loading="lazy"></button>
+      <button><img src="assets/fotos/am-3754.jpg" alt="Andrés Mejía de pie" loading="lazy"></button>
+      <button><img src="assets/fotos/am-3765.jpg" alt="Andrés Mejía sentado en el piso" loading="lazy"></button>
+      <button><img src="assets/fotos/am-3749.jpg" alt="Retrato de Andrés Mejía" loading="lazy"></button>
+      <button><img src="assets/fotos/am-3747.jpg" alt="Andrés Mejía de perfil" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+<div class="caja" id="caja" role="dialog" aria-label="Foto ampliada">
+  <button class="x" aria-label="Cerrar">×</button>
+  <button class="ant" aria-label="Anterior">‹</button>
+  <img alt="">
+  <button class="sig" aria-label="Siguiente">›</button>
+</div>
+
+<!-- 8 · PRENSA -->
+<section class="prensa" id="prensa">
+  <div class="wrap">
+    <div class="rev">
+      <div class="eyebrow">Prensa</div>
+      <h2 class="h2">Lo que han dicho de mi música</h2>
+      <span class="linea"></span>
+    </div>
+    <div class="grid-p rev">
+      <a class="card" href="https://larazon.co/el-monteriano-andres-mejia-conquista-el-panorama-musical-con-su-nuevo-sencillo-caminando/" target="_blank" rel="noopener">
+        <div class="medio">La Razón.co</div>
+        <div class="titular">“El monteriano Andrés Mejía conquista el panorama musical con su nuevo sencillo <i>Caminando</i>”</div>
+        <div class="row"><img src="assets/portadas/c-caminando.jpg" alt="" loading="lazy"><span class="leer">Leer nota →</span></div>
+      </a>
+      <a class="card" href="https://elmeridiano.co/cordoba/vida-hoy/me-tengo-a-mi-nueva-apuesta-de-andres-mejia" target="_blank" rel="noopener">
+        <div class="medio">El Meridiano</div>
+        <div class="titular">“<i>Me tengo a mí</i>, nueva apuesta de Andrés Mejía”</div>
+        <div class="row"><img src="assets/portadas/c-me-tengo-a-mi.jpg" alt="" loading="lazy"><span class="leer">Leer nota →</span></div>
+      </a>
+      <a class="card" href="https://frecuenciaalternativa.net/andres-mejia-lanza-su-nueva-cancion-homo-deus/" target="_blank" rel="noopener">
+        <div class="medio">Frecuencia Alternativa</div>
+        <div class="titular">“Andrés Mejía lanza su nueva canción <i>Homo Deus</i>”</div>
+        <div class="row"><img src="assets/portadas/c-homo-deus.jpg" alt="" loading="lazy"><span class="leer">Leer nota →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 9 · CONTACTO -->
+<section class="contacto" id="contacto">
+  <div class="cont rev">
+    <div class="eyebrow">Booking y contacto</div>
+    <h2 class="h1">¡Hablemos!</h2>
+    <span class="linea"></span>
+    <p>¿Quieres llevar mi música a tu escenario, tu festival o tu evento? Escríbeme y lo hacemos realidad.</p>
+    <div class="dato"><div class="k">Teléfono / WhatsApp</div><div class="v"><a href="https://wa.me/573126366559" target="_blank" rel="noopener">+57 312 636 6559</a></div></div>
+    <div class="dato"><div class="k">Correo</div><div class="v"><a href="mailto:andresmejiamusic@gmail.com">andresmejiamusic@gmail.com</a></div></div>
+    <div class="redes">
+      <a href="https://www.instagram.com/andresmejiamusica/" target="_blank" rel="noopener"><div class="r">Instagram</div><div class="u">@andresmejiamusica</div><div class="c">3.594 seguidores</div></a>
+      <a href="https://www.tiktok.com/@andresmejiamusic1" target="_blank" rel="noopener"><div class="r">TikTok</div><div class="u">@andresmejiamusic1</div><div class="c">Videos y en vivo</div></a>
+      <a href="https://www.youtube.com/@andresmejiamusic" target="_blank" rel="noopener"><div class="r">YouTube</div><div class="u">@andresmejiamusic</div><div class="c">939 suscriptores</div></a>
+      <a href="https://open.spotify.com/artist/4WZKN2tmB7vlnxE10CWF1C" target="_blank" rel="noopener"><div class="r">Spotify</div><div class="u">Andrés Mejía</div><div class="c">Escúchame aquí</div></a>
+    </div>
+  </div>
+  <div class="foto"><img src="assets/fotos/am-3768.jpg" alt="Retrato de Andrés Mejía con sombrero" loading="lazy"></div>
+</section>
+
+<footer>
+  <img class="sello" src="assets/marca/sello-crema.svg" alt="">
+  <div class="lema">Lo imposible cuesta un poco más.</div>
+  <small>© 2026 Andrés Mejía · Montería, Colombia</small>
+</footer>
+
+<script>
+  // Menú fijo: se vuelve sólido al bajar
+  const nav = document.getElementById('nav');
+  const fijar = () => nav.classList.toggle('solida', scrollY > 40);
+  addEventListener('scroll', fijar, { passive: true }); fijar();
+
+  // Menú en celular
+  const enlaces = document.getElementById('enlaces');
+  document.getElementById('menu').onclick = () => enlaces.classList.toggle('abierto');
+  enlaces.querySelectorAll('a').forEach(a => a.onclick = () => enlaces.classList.remove('abierto'));
+
+  // Aparición suave
+  const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vis'); obs.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll('.rev').forEach(el => obs.observe(el));
+
+  // Videos: se cargan solo al tocarlos (la página abre más rápido)
+  document.querySelectorAll('.th[data-yt]').forEach(th => th.addEventListener('click', () => {
+    if (th.classList.contains('on')) return;
+    th.classList.add('on');
+    th.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + th.dataset.yt + '?autoplay=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Video de Andrés Mejía"></iframe>';
+  }));
+
+  // Galería con visor
+  const fotos = [...document.querySelectorAll('#galeria-fotos img')];
+  const caja = document.getElementById('caja'), grande = caja.querySelector('img');
+  let i = 0;
+  const ver = n => { i = (n + fotos.length) % fotos.length; grande.src = fotos[i].src; grande.alt = fotos[i].alt; caja.classList.add('on'); };
+  fotos.forEach((f, n) => f.parentElement.onclick = () => ver(n));
+  caja.querySelector('.x').onclick = () => caja.classList.remove('on');
+  caja.querySelector('.ant').onclick = e => { e.stopPropagation(); ver(i - 1); };
+  caja.querySelector('.sig').onclick = e => { e.stopPropagation(); ver(i + 1); };
+  caja.onclick = e => { if (e.target === caja) caja.classList.remove('on'); };
+  addEventListener('keydown', e => {
+    if (!caja.classList.contains('on')) return;
+    if (e.key === 'Escape') caja.classList.remove('on');
+    if (e.key === 'ArrowLeft') ver(i - 1);
+    if (e.key === 'ArrowRight') ver(i + 1);
+  });
+</script>
+</body>
+</html>
